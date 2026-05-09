@@ -33,12 +33,7 @@ class MyApp extends StatelessWidget {
         ),
       ),
       debugShowCheckedModeBanner: false,
-      home: Builder(
-        builder: (context) {
-          SizeConfig.init(context);
-          return const SplashScreen();
-        },
-      ),
+      home: const SplashScreen(),
     );
   }
 }
