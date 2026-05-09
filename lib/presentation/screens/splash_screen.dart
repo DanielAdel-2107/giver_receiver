@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:giver_receiver/logic/services/sized_config.dart';
 import 'package:giver_receiver/presentation/screens/on_boarding_screen.dart';
 
 class SplashScreen extends StatefulWidget {
